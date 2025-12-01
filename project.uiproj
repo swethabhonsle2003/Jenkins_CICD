@@ -1,0 +1,6 @@
+{
+  "Name": "Jenkins_CICD",
+  "ProjectType": "Tests",
+  "Description": "",
+  "MainFile": "Main.xaml"
+}
